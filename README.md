@@ -1,0 +1,1 @@
+ Python simulation that models satellite orbital trajectories using Kepler;s equations. Computes orbital radius across 1,000 angular increments to accurately map the satellite path, and calculates periapsis and apoapsis positions to determine minimum and maximum velocities and altitudes.
